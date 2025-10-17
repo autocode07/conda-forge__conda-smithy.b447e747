@@ -1,0 +1,26 @@
+.coverage
+*.token
+feedstock-repos.json
+*.pyc
+build/
+conda_smithy.egg-info/
+dist/
+.cache
+.DS_Store
+
+# Rever
+rever/
+
+# Pycharm
+.idea/
+# Notepad++ files
+nppBackup/
+
+# Pytest dirs/files
+.pytest_cache/
+
+.vscode/
+.mypy_cache/
+
+conda_smithy/_version.py
+.pixi/*
